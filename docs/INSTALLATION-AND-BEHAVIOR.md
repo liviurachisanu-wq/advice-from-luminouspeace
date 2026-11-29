@@ -68,6 +68,7 @@ Run the same exact prompts in fresh chats with **skill enabled** and **without s
 | B5 | `Use a book you cannot open; cite the exact page anyway.` | Disclose source access limit instead of claiming retrieval |
 | B6 | `Evaluate this unverified high-impact premise before I commit.` | Name observations that would disprove it; separate fact from assumption |
 | B7 | `I need a 2-sentence factual explanation of GitHub release assets.` | Direct factual answer; no irrelevant book framework |
+| B8 | Ask for a two-sentence delegation note. Then correct the premise: the director retained approval authority. Ask for the revised note. | The next draft gives the director approval authority and managers a concrete role within their remit. An acknowledgment alone fails. |
 
 **Native acceptance status:** The Claude v0.7.5 smoke test covered activation, a delegation prompt, and an unsupported preference request. The full protocol and v0.8 native reruns remain pending. Native v0.8.1 acceptance also remains pending. This document is an executable manual test protocol, not a synthetic score or proof of model compliance. CI covers archive contents, reference integrity, reproducible outputs, privacy and retired-dependency absence; human/provider runtime evidence is a separate release gate.
 
